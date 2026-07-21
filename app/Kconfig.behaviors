@@ -105,6 +105,20 @@ config ZMK_BEHAVIOR_TAP_DANCE_MAX_HELD
 
 endif
 
+config ZMK_BEHAVIOR_LAYER_DANCE
+    bool
+    default y
+    depends on DT_HAS_ZMK_BEHAVIOR_LAYER_DANCE_ENABLED
+
+if ZMK_BEHAVIOR_LAYER_DANCE
+
+config ZMK_BEHAVIOR_LAYER_DANCE_MAX_HELD
+    int "Layer Dance Max Held"
+    help
+      Max number of simultaneously held layer dances
+
+endif
+
 config ZMK_BEHAVIOR_INPUT_TWO_AXIS
     bool
     default y
